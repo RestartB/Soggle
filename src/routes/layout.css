@@ -1,5 +1,5 @@
 @import 'tailwindcss';
 
 @theme {
-	--font-figtree: 'Figtree', sans-serif;
+  --font-figtree: 'Figtree', sans-serif;
 }
