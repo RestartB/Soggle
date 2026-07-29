@@ -9,6 +9,7 @@
   import { Confetti } from 'svelte-confetti';
   import { Toaster, toast } from 'svelte-sonner';
   import { asset } from '$app/paths';
+  import { fiveLetterWords } from '$lib/words';
 
   const word = 'SOGGY';
   const alphabet = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ';
@@ -51,6 +52,11 @@
   function calculateRow() {
     let i = 0;
     let greens = 0;
+
+    if (!fiveLetterWords.includes(rows[activeRow].join('').toLowerCase())) {
+      toast.error('Invalid word');
+      return;
+    }
 
     for (let tile in rows[activeRow]) {
       tile = rows[activeRow][tile];
