@@ -1,13 +1,19 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
-  "extends": ["config:best-practices", "schedule:daily"],
+  "extends": ["config:best-practices", "schedule:daily", "group:allNonMajor"],
   "rangeStrategy": "pin",
   "minimumReleaseAge": "3 days",
   "packageRules": [
     {
       "description": "Automerge non-major updates",
       "matchUpdateTypes": ["minor", "patch"],
-      "automerge": true
+      "automerge": true,
+      "automergeType": "pr"
     }
-  ]
+		{
+			"description": "Review major updates separately",
+			"matchUpdateTypes": ["major"],
+			"automerge": false
+		}
+	]
 }
