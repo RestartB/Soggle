@@ -12,7 +12,6 @@
 		Icon,
 		title,
 		width = 466,
-		height = 564,
 		padding = 16,
 		gap = 0,
 		zIndex = 50,
@@ -28,7 +27,6 @@
 		Icon?: LucideIcon;
 		title?: string;
 		width?: number;
-		height?: number;
 		padding?: number;
 		gap?: number;
 		zIndex?: number;
@@ -58,7 +56,7 @@
 		class="relative overflow-auto rounded-xl border-2 border-zinc-300 bg-zinc-100 dark:border-zinc-700 dark:bg-zinc-800"
 		style="
       width: min({width}px, 100%);
-      height: min({height}px, calc(100vh - 5rem));
+      height: min(fit-content, calc(100vh - 5rem));
     "
 	>
 		<div

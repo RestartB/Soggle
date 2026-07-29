@@ -127,7 +127,7 @@
 </script>
 
 {#snippet buttons()}
-	<div class="flex w-full items-center justify-center gap-2">
+	<div class="flex w-full flex-wrap items-center justify-center gap-2">
 		<button
 			class="flex cursor-pointer items-center justify-center rounded-lg border-2 border-zinc-300 bg-zinc-200 p-1 transition-colors hover:bg-zinc-100 dark:border-zinc-600 dark:bg-zinc-700 hover:dark:bg-zinc-500"
 			onclick={async () => {
@@ -168,7 +168,6 @@
 	<FullscreenOverlay
 		title="Sorry..."
 		class="text-center"
-		height={250}
 		gap={16}
 		onClose={() => {
 			toast.info('To start a new game, press enter');
@@ -176,7 +175,7 @@
 		bind:overlayOpen={lossOverlayOpen}
 	>
 		<p>It took too many tries for you to guess <b>SOGGY.</b> Maybe try again?</p>
-		<hr />
+		<hr class="text-zinc-300 dark:text-zinc-700" />
 		{@render buttons()}
 	</FullscreenOverlay>
 {/if}
@@ -200,7 +199,6 @@
 	<FullscreenOverlay
 		title="Congratulations!"
 		class="text-center"
-		height={200}
 		gap={16}
 		onClose={() => {
 			toast.info('To start a new game, press enter');
@@ -208,7 +206,7 @@
 		bind:overlayOpen={winOverlayOpen}
 	>
 		<p>You managed to guess <b>SOGGY</b> in <b>{activeRow} attempts!</b></p>
-		<hr />
+		<hr class="text-zinc-300 dark:text-zinc-700" />
 		{@render buttons()}
 	</FullscreenOverlay>
 {/if}
@@ -231,10 +229,10 @@
 {/snippet}
 
 <div
-	class="flex h-full max-h-screen min-h-screen w-full flex-col items-center justify-center gap-2 overflow-auto"
+	class="flex h-full max-h-screen min-h-screen w-full flex-col items-center justify-center gap-2 overflow-auto p-4"
 >
 	<h1 class="text-4xl font-bold">Soggle</h1>
-	<p class="mb-2">How many guesses will it take for you to guess <b>soggy?</b></p>
+	<p class="mb-2">How many guesses will it take for you to guess <b>SOGGY?</b></p>
 
 	{#if gameReady}
 		{#each rows as row, i}
