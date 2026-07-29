@@ -1,10 +1,18 @@
 <script lang="ts">
-	import './layout.css';
-	import favicon from '$lib/assets/favicon.svg';
-
-	let { children } = $props();
+  import { asset } from '$app/paths';
+  import './layout.css';
+  let { children } = $props();
 </script>
 
-<svelte:head><link rel="icon" href={favicon} /></svelte:head>
+<svelte:head>
+  <title>Soggle</title>
+  <link rel="icon" href={asset('/icon.webp')} />
+
+  <meta property="og:title" content="Soggle" />
+  <meta property="og:description" content="How many guesses will it take for you to guess Soggy?" />
+  <meta property="og:url" content="https://soggle.restartb.xyz" />
+  <meta property="og:image" content={asset('/icon.webp')} />
+  <meta name="description" content="How many guesses will it take for you to guess Soggy?" />
+</svelte:head>
 
 {@render children()}
