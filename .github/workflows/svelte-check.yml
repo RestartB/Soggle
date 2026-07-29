@@ -25,9 +25,6 @@ jobs:
           node-version: 24.18.0
           cache: 'pnpm'
 
-      - name: Prepare blank env file
-        run: cp .env.example .env
-
       - name: Install dependencies
         run: pnpm ci
 
