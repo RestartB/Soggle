@@ -13,7 +13,7 @@
 </script>
 
 <button
-  class={`flex h-12 min-w-fit flex-1 cursor-pointer items-center justify-center rounded-lg border-2 border-zinc-300 text-xl font-bold transition-all hover:brightness-120 active:scale-95 dark:border-zinc-700 ${className}`}
+  class={`flex h-12 min-w-fit flex-1 cursor-pointer touch-manipulation items-center justify-center rounded-lg border-2 border-zinc-300 text-xl font-bold transition-all hover:brightness-120 active:scale-95 dark:border-zinc-700 ${className}`}
   class:bg-zinc-200={status === -1}
   class:dark:bg-zinc-800={status === -1}
   class:bg-zinc-400={status === 0}
