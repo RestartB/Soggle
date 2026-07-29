@@ -145,7 +145,7 @@
 
 {#snippet buttons()}
   <div class="flex w-full flex-wrap items-center justify-center gap-2">
-    <button
+    <!-- <button
       class="flex cursor-pointer items-center justify-center rounded-lg border-2 border-zinc-300 bg-zinc-200 p-1 px-2 transition-colors hover:bg-zinc-100 dark:border-zinc-600 dark:bg-zinc-700 hover:dark:bg-zinc-500"
       onclick={async () => {
         let resultStr = `Soggle ${winOverlayOpen ? activeRow : 'X'}/6 - https://soggle.restartb.xyz`;
@@ -178,7 +178,7 @@
       }}
     >
       Copy result to clipboard
-    </button>
+    </button> -->
     <button
       class="flex cursor-pointer items-center justify-center rounded-lg border-2 border-zinc-300 bg-zinc-200 p-1 px-2 transition-colors hover:bg-zinc-100 dark:border-zinc-600 dark:bg-zinc-700 hover:dark:bg-zinc-500"
       onclick={() => {
