@@ -95,23 +95,27 @@
 		console.debug(`pressed the ${event.key} key`);
 		const value = event.key.toUpperCase();
 
-		if (!gameActive) {
+		if (!gameReady) {
 			return;
 		}
 
-		if (event.key == 'Enter') {
+		if (value == 'ENTER') {
 			if (pos !== 5) {
 				return;
 			}
 
-			calculateRow();
-		} else if (event.key === 'Backspace') {
+			if (gameActive) {
+				calculateRow();
+			} else if (!lossOverlayOpen && !winOverlayOpen) {
+				startGame();
+			}
+		} else if (value === 'BACKSPACE' && gameActive) {
 			rows[activeRow][pos - 1] = '';
 			if (pos === 0) {
 				return;
 			}
 			pos -= 1;
-		} else {
+		} else if (gameActive) {
 			if (!alphabet.includes(value) || pos === 5) {
 				return;
 			}
