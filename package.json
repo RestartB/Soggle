@@ -27,17 +27,17 @@
     "prettier": "3.9.10",
     "prettier-plugin-svelte": "4.1.1",
     "prettier-plugin-tailwindcss": "0.8.1",
-    "svelte": "5.57.2",
+    "svelte": "5.57.3",
     "svelte-check": "4.7.7",
     "svelte-confetti": "2.3.2",
     "tailwindcss": "4.3.3",
     "typescript": "6.0.3",
-    "typescript-eslint": "8.72.0",
+    "typescript-eslint": "8.72.1",
     "vite": "8.3.5",
-    "wrangler": "4.152.0"
+    "wrangler": "4.156.0"
   },
   "dependencies": {
-    "@lucide/svelte": "1.61.0",
-    "svelte-sonner": "1.2.1"
+    "@lucide/svelte": "1.64.0",
+    "svelte-sonner": "1.2.2"
   }
 }
