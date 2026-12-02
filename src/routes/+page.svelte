@@ -2,14 +2,14 @@
   /* eslint-disable svelte/require-each-key */
   import { onMount } from 'svelte';
 
-  import Key from '$lib/components/Key.svelte';
-  import FullscreenOverlay from '$lib/components/FullscreenOverlay.svelte';
+  import Key from '#lib/components/Key.svelte';
+  import FullscreenOverlay from '#lib/components/FullscreenOverlay.svelte';
   import { LoaderCircle, Frown, PartyPopper } from '@lucide/svelte';
 
   import { Confetti } from 'svelte-confetti';
   import { Toaster, toast } from 'svelte-sonner';
   import { asset } from '$app/paths';
-  import { fiveLetterWords } from '$lib/words';
+  import { fiveLetterWords } from '#lib/words.ts';
 
   const word = 'SOGGY';
   const alphabet = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ';
@@ -256,7 +256,8 @@
   class="flex h-full max-h-screen min-h-screen w-full flex-col items-center justify-center gap-2 overflow-auto p-4 text-center"
 >
   <div class="flex items-center justify-center gap-2">
-    <img src={asset('/icon.webp')} class="h-10 w-10 rounded-lg" alt="Soggy Cat" />
+    <img src={asset('icon.webp')} class="h-10 w-10 rounded-lg" alt="Soggy Cat" />
+
     <h1 class="mb-2 text-4xl font-bold [@media(min-height:701px)]:mb-0">Soggle</h1>
   </div>
 
@@ -322,8 +323,9 @@
       href="https://restartb.xyz"
       target="_blank"
       class="transition-colors hover:font-semibold hover:text-zinc-900 dark:hover:text-zinc-100"
-      >Restart</a
     >
+      Restart
+    </a>
     - approved by case
   </footer>
 </div>

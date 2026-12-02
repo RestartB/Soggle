@@ -10,10 +10,10 @@
       "automerge": true,
       "automergeType": "pr"
     },
-	{
-		"description": "Review major updates separately",
-		"matchUpdateTypes": ["major"],
-		"automerge": false
-	}
+    {
+      "description": "Review major updates separately",
+      "matchUpdateTypes": ["major"],
+      "automerge": false
+    }
   ]
 }

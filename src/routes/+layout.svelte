@@ -6,7 +6,7 @@
 
 <svelte:head>
   <title>Soggle</title>
-  <link rel="icon" href={asset('/icon.webp')} />
+  <link rel="icon" href={asset('icon.webp')} />
 
   <meta property="og:title" content="Soggle" />
   <meta property="og:description" content="How many guesses will it take for you to guess Soggy?" />
