@@ -3,6 +3,9 @@
   "extends": ["config:best-practices", "schedule:weekly", "group:allNonMajor"],
   "rangeStrategy": "pin",
   "minimumReleaseAge": "3 days",
+  "lockFileMaintenance": {
+    "minimumReleaseAge": null
+  },
   "packageRules": [
     {
       "description": "Automerge non-major updates",
