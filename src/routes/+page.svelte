@@ -326,6 +326,5 @@
     >
       Restart
     </a>
-    - approved by case
   </footer>
 </div>
