@@ -318,7 +318,7 @@
   {/if}
 
   <footer class="font-sm mt-2 text-zinc-900/30 dark:text-zinc-100/30">
-    <b>2026,</b>
+    <b>2027,</b>
     <a
       href="https://restartb.xyz"
       target="_blank"
